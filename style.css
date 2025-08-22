@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+body {
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 300;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 30px 10px;
+    }
+    img.profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 20px;
+    }
+    h1 {
+      margin: 15px 0 5px;
+    }
+    h2 {
+      margin: 5px 0 20px;
+      font-weight: 400;
+      color: #ddd;
+    }
+    p {
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 20px;
+      background: #e74c3c;
+      color: rgb(62, 28, 198);
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #c0392b;
+    }
+    .socials {
+      margin: 30px 0;
+    }
+    .socials a img {
+      width: 40px;
+      height: 40px;
+      margin: 0 10px;
+      transition: transform 0.2s ease;
+    }
+    .socials a img:hover {
+      transform: scale(1.2);
+    }
+.card {
+  background-color: #EEEEEE;
+  padding: 50px;
+  width: 500px;
+  margin: 25px auto;
+  border-radius: 5px;
+  border: 1px solid #570A57;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+}
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
